@@ -1,0 +1,7 @@
+{
+  "name": "KlubKeep",
+  "description": "A comprehensive management platform for grassroots sports, featuring a unified global profile for parents, coaches, and admins.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
